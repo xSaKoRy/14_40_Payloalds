@@ -136,6 +136,21 @@
       "icon_key": "",
       "details_url": "https://github.com/phantomptr/ps5upload/releases",
       "source": "https://github.com/phantomptr/ps5upload"
+    },
+    {
+      "id": "ezremote-client",
+      "name": "ezRemote Client",
+      "filename": "ezRemote-Loader-1.04.elf",
+      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.26/ezRemote-Loader-1.04.elf",
+      "description": "Connect the PS5 to remote FTP/SFTP, SMB, NFS, WebDAV and HTTP servers to transfer files, with a commander-style GUI and multi-tasking.",
+      "version": "2.26",
+      "last_update": "2026-12-27",
+      "category": "PS4/PS5 homebrew",
+      "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3",
+      "author": "cy33hc",
+      "icon_key": "",
+      "details_url": "https://github.com/cy33hc/ps5-ezremote-client",
+      "source": "https://github.com/cy33hc/ps5-ezremote-client"
     }
   ]
 }
