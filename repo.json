@@ -1,6 +1,6 @@
 {
   "name": "xSaKoRy",
-  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=3",
+  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=4",
   "payloads": [
     {
       "id": "gtavi-unlockfps",
@@ -166,6 +166,21 @@
       "icon_key": "319d188848950bcb8b4969c6ad51ef89e121dcfcbc7a506210e42d7b5debb276",
       "details_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k"
+    },
+    {
+      "id": "ps5-download-manager",
+      "name": "PS5 Download Manager",
+      "filename": "PS5-Download-Manager-2.2.0.elf",
+      "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
+      "description": "Jailbroken PS5 download manager payload: multi-connection downloads, torrents, archive extraction, PKG install and file manager.",
+      "version": "v2.2.0",
+      "last_update": "2026-12-27",
+      "category": "PS4/PS5 homebrew",
+      "checksum": "4dcbf2bd09dd98bd311257a4a489e5321e7b830b784912cd3fba7cd9bc5d25ff",
+      "author": "jpemendonca",
+      "icon_key": "edda5770b1bad93638c539f9fd19e5f1065b60ce23904904e403d8793481860d",
+      "details_url": "https://github.com/jpemendonca/PS5-Download-Manager/releases",
+      "source": "https://github.com/jpemendonca/PS5-Download-Manager"
     }
   ]
 }
