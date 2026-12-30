@@ -1,6 +1,6 @@
 {
   "name": "xSaKoRy",
-  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=2",
+  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=3",
   "payloads": [
     {
       "id": "gtavi-unlockfps",
@@ -16,21 +16,6 @@
       "icon_key": "f26fed307d1d028118a2724a9438c6ba075122a56a663f5275eb6e795c6e7e63",
       "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md",
       "source": "https://github.com/HSgod/ViceTuner"
-    },
-    {
-      "id": "kstuff-ng-14xx",
-      "name": "kstuff-ng 14.xx (Fenix46)",
-      "filename": "kstuff-ng_14xx_Fenix46_v0.1.7.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
-      "description": "PS5 homebrew payload fork; catalog metadata only.",
-      "version": "ElKerninoStuff 0.1.7",
-      "last_update": "2026-12-28",
-      "category": "PS4/PS5 homebrew",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
-      "author": "Fenix46",
-      "icon_key": "304b008e30b2201355086d6b903193c75d253d4807a36db1f19f6d9204f8bc43",
-      "details_url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx"
     },
     {
       "id": "elnino-autoloader",
@@ -125,13 +110,13 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload-14.0.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "filename": "ps5upload-14.0.18.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.14",
-      "last_update": "2026-12-28",
+      "version": "v14.0.18",
+      "last_update": "2026-12-30",
       "category": "PS4/PS5 homebrew",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
       "author": "phantomptr",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
       "details_url": "https://github.com/phantomptr/ps5upload/releases",
@@ -170,13 +155,13 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng-p2k (Pharaoh2k)",
-      "filename": "kstuff-ng-p2k-1.06.2.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "filename": "kstuff-ng-p2k-1.06.3.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
       "description": "kstuff-ng fork by Pharaoh2k: unified PS5 FW 1.00-14.42 build with faster 14.20-14.42 FPKG load speeds and p2k stability fixes.",
-      "version": "v1.06-p2k.2",
-      "last_update": "2026-12-28",
+      "version": "v1.06-p2k.3",
+      "last_update": "2026-12-29",
       "category": "PS4/PS5 homebrew",
-      "checksum": "defa79131e9d90c3c09c747daf3b88ed976950625d74d81c13cb1dc1681a94ca",
+      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
       "author": "Pharaoh2k",
       "icon_key": "319d188848950bcb8b4969c6ad51ef89e121dcfcbc7a506210e42d7b5debb276",
       "details_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
