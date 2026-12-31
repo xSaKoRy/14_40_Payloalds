@@ -1,6 +1,6 @@
 {
   "name": "xSaKoRy",
-  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=4",
+  "icons_url": "https://raw.githubusercontent.com/xSaKoRy/14_40_Payloalds/main/icons.json?v=5",
   "payloads": [
     {
       "id": "gtavi-unlockfps",
@@ -181,6 +181,21 @@
       "icon_key": "edda5770b1bad93638c539f9fd19e5f1065b60ce23904904e403d8793481860d",
       "details_url": "https://github.com/jpemendonca/PS5-Download-Manager/releases",
       "source": "https://github.com/jpemendonca/PS5-Download-Manager"
+    },
+    {
+      "id": "recompstore",
+      "name": "RecompStore",
+      "filename": "RecompStore-Installer-4.0.3.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/RecompStore-Installer.elf",
+      "description": "Free homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps and tools from the console.",
+      "version": "v4.0.3",
+      "last_update": "2026-12-27",
+      "category": "PS4/PS5 homebrew",
+      "checksum": "4180618c2e6e360cb20d09be7902ef5c01cf4690e1ec0ea3e56b27bbd9cee230",
+      "author": "elripalda",
+      "icon_key": "339c6686539f2894567e61ad2ab4501d55a2515a3fbc5fd7548792e2d9e843a8",
+      "details_url": "https://github.com/elripalda/RecompStore/releases",
+      "source": "https://github.com/elripalda/RecompStore"
     }
   ]
 }
